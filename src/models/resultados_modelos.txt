@@ -1,0 +1,4 @@
+Modelo,Accuracy,Recall,F1-Score
+SVM,0.7406,0.7895,0.7526
+Neural Network,0.7391,0.7714,0.7472
+Naive Bayes,0.7145,0.7412,0.7219

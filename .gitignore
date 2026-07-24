@@ -1,0 +1,16 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+
+# Dados pesados / exploratórios (não necessários para reproduzir os resultados finais)
+# As 12 pastas em Data/Input/ foram usadas apenas para testar diferentes
+# configurações de preprocessing antes de escolher a versão final
+# (Data/chosen preprocessing/), que é a usada pelos scripts de modelação.
+Data/Input/
+
+# Dataset em bruto (público, disponível na fonte original — ver README)
+Data/raw/
