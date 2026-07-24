@@ -62,11 +62,11 @@ Projeto AC/
 │   ├── chosen preprocessing/     # Preprocessing final (Binary + Multiclass)
 │   ├── output/                   # Resultados por modelo
 │   └── results/                  # Resultados finais consolidados + matrizes de confusão + gráficos
+│   ├── report/                   # Relatório completo do projeto
 ├── src/
 │   ├── utils/                    # Preprocessing e geração de ficheiros de treino/teste
 │   ├── Hyper Parameters/         # Grid search de hiperparâmetros por modelo
 │   └── models/                   # Treino e avaliação de cada modelo (binário e multiclasse)
-└── Data/report/                  # Relatório completo do projeto
 ```
 
 ## Como reproduzir
